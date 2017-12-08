@@ -2,7 +2,7 @@
 
 # Cuju System Architecture
 ![Cuju Arch](https://i.imgur.com/1uBnbcM.png)
-## Initialize Cuju
+## Initialize FT
 ## Backup Channel 
 ### QIOChannel Primary
 ### QIOChannel Slave
