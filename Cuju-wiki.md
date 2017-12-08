@@ -1,7 +1,7 @@
 # Welcome to the Cuju wiki!
 
 # Cuju System Architecture
-
+![Cuju Arch](https://i.imgur.com/1uBnbcM.png)
 ## Initialize Cuju
 ## Backup Channel 
 ### QIOChannel Primary
